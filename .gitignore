@@ -375,3 +375,6 @@ ehthumbs.db
 $RECYCLE.BIN/
 
 _NCrunch*
+public/
+.hugo_build.lock
+resources/_gen/

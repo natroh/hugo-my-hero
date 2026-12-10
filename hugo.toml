@@ -1,0 +1,8 @@
+baseURL = 'https://hugo-my-hero.netlify.app/'
+languageCode = 'nl-nl'
+title = 'Mijn Hugo Site'
+theme = 'ananke'
+
+[caches]
+  [caches.images]
+    dir = ':cacheDir/images'
